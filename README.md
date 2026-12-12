@@ -143,11 +143,12 @@ Postman and Open Collection request collections.
 - [Wayfair Supplier Authentication GraphQL API](https://apis.io/collections/wayfair/open-wayfair-graphql-api/)
 - [Wayfair Supplier API](https://apis.io/collections/wayfair/open-wayfair-supplier-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Wayfair — jsonschema rules](https://apis.io/rules/wayfair/wayfair-jsonschema-spectral-rules/)
+- [Wayfair API Rules](https://apis.io/rules/wayfair/wayfair-rules/)
 - [Wayfair API Rules](https://apis.io/rules/wayfair/wayfair-spectral-rules/)
 
 #### Security (3)
@@ -186,18 +187,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 69.3 |
+| Contract quality | 77.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 28.7** — agent-ready
+**Agent readiness 28.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -220,6 +221,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
