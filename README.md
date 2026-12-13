@@ -183,6 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.wayfair.com/)
 - [Documentation](https://developer.wayfair.io/posts/graphQL)
+- [Getting started](https://developer.wayfair.io/posts/vendor-integration-guide)
 - [GitHub](https://github.com/wayfair)
 
 ## API Evangelist rating
